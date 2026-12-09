@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25154c">
+  <title>Snooze — Games</title>
+  <link rel="stylesheet" href="snooze.css">
+</head>
+<body>
+  <main class="snooze-shell">
+    <header class="topbar">
+      <div class="brand"><img class="brand-mark" src="Snooze Icons/Snooze Accent Colours.png" alt=""><span class="brand-name">SNOO<em>ZE</em></span></div>
+      <nav class="portal-nav" aria-label="Library navigation"><button class="nav-tab active" data-library-filter="all" type="button">All games</button><button class="nav-tab" data-library-filter="favorites" type="button">★ Favourites</button><button class="nav-tab" data-library-filter="recent" type="button">Recently played</button><button class="nav-tab" data-library-filter="Flux" type="button">Flux</button><button class="nav-tab" data-library-filter="Offline" type="button">Offline pack</button></nav>
+      <div class="top-actions"><div class="status"><span class="status-dot"></span>Local</div><button class="support-button" id="support-open" type="button">Support</button><button class="kill-button" data-kill type="button">Kill</button></div>
+    </header>
+    <section id="library-view">
+      <div class="hero"><div><p class="eyebrow">Snooze arcade</p><h1>Play something<br><span>good.</span></h1><p>390 games, ready to open. No sign-ups. No feed. Just pick a card.</p></div><div class="hero-note"><strong id="total-count">390</strong><span>local games</span><button id="random-game" class="hero-random" type="button">Pick for me ↗</button></div></div>
+      <div class="toolbar"><label class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input id="game-search" type="search" placeholder="Search the library" autocomplete="off"></label><span id="game-count">390 games</span></div>
+      <div class="category-bar" aria-label="Game sources"><span class="category-label">Browse</span><button class="category-chip active" data-library-filter="all" type="button">Everything</button><button class="category-chip" data-library-filter="favorites" type="button">★ Favourites</button><button class="category-chip" data-library-filter="recent" type="button">Recently played</button><button class="category-chip" data-library-filter="Flux" type="button">Flux originals</button><button class="category-chip" data-library-filter="Offline" type="button">Offline HTML</button></div>
+      <section id="game-grid" class="game-grid" aria-label="Local games"></section>
+    </section>
+    <section id="play-view" class="play-view" hidden>
+      <div class="play-head"><div><button class="ghost-button" data-close-game type="button">← Back</button><h2 id="play-title">Game</h2><code class="play-path" id="play-path"></code></div><div class="play-actions"><button class="ghost-button" id="fullscreen-game" type="button">Fullscreen</button><button class="ghost-button" id="play-current" type="button">Reload</button></div></div>
+      <div class="game-stage" id="game-stage"><iframe id="game-frame" title="Local game" allow="fullscreen; autoplay; gamepad" referrerpolicy="no-referrer"></iframe></div>
+    </section>
+    <footer class="footer"><span>Snooze / local games</span><span><b id="year"></b></span></footer>
+  </main>
+  <div class="support-modal" id="support-modal" hidden><section class="support-card" role="dialog" aria-modal="true" aria-labelledby="support-title"><div class="support-head"><div><h2 id="support-title">Support us!</h2><p>Follow along or say hi.</p></div><button class="support-close" id="support-close" type="button" aria-label="Close">×</button></div><nav class="social-list" aria-label="Social media"><a href="https://www.instagram.com/pwn.nxtcoreee3" target="_blank" rel="noopener">Instagram <small>@pwn.nxtcoreee3 ↗</small></a><a href="https://www.tiktok.com/@nxtcoreee3" target="_blank" rel="noopener">TikTok <small>@nxtcoreee3 ↗</small></a><a href="https://www.snapchat.com/add/nxtcoreee3" target="_blank" rel="noopener">Snapchat <small>nxtcoreee3 ↗</small></a><a href="https://discord.gg/Jmpzp36PfX" target="_blank" rel="noopener">Discord <small>Join ↗</small></a><a href="https://x.com/xnxtcoreee3" target="_blank" rel="noopener">X <small>@xnxtcoreee3 ↗</small></a><a href="https://github.com/nxtcoreee3" target="_blank" rel="noopener">GitHub <small>nxtcoreee3 ↗</small></a><a href="https://www.youtube.com/@nxtcoreee3" target="_blank" rel="noopener">YouTube <small>@nxtcoreee3 ↗</small></a><a href="https://ko-fi.com/nxtcoreee3" target="_blank" rel="noopener">Ko-fi <small>Support ↗</small></a></nav></section></div>
+  <script src="offline-games.js"></script><script src="snooze.js"></script>
+</body>
+</html>
